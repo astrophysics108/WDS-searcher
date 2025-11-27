@@ -1,2 +1,3 @@
 # WDS-searcher
-because stelle doppie is not it
+
+A searcher for the Washington Double Star Database :)
